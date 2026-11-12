@@ -1,2 +1,16 @@
-node_modules/
-coverage/
+*
+!*/
+
+# Repository metadata and documentation
+!/.gitignore
+!/LICENSE
+!/README.md
+!/.github/workflows/ci.yml
+
+# Package metadata
+!/package.json
+!/package-lock.json
+
+# Source and tests
+!/src/**/*.js
+!/test/**/*.test.js
