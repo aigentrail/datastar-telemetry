@@ -14,6 +14,17 @@ hidden-page delivery, with a fetch fallback.
 
 ## Getting started
 
+Install from npm for use with your application's bundler:
+
+```sh
+npm install @gentrail/datastar-telemetry
+```
+
+Import the client from `@gentrail/datastar-telemetry` and the Datastar plugins
+from `@gentrail/datastar-telemetry/datastar`.
+
+### Without a bundler
+
 Copy `src/telemetry.js` and `src/datastar.js` into your static assets, keeping
 both files in the same directory. The examples below use `/telemetry/`.
 
@@ -164,4 +175,17 @@ JavaScript with Biome using four-space indentation.
 
 ## License
 
-[MIT](LICENSE)
+Available under either the [MIT License](LICENSE) or the
+[Apache License 2.0](LICENSE-APACHE), at your option.
+
+## Releases
+
+CI runs tests, type checking, and package checks on pushes and pull requests.
+To release, update the version in both package manifests, merge to `main`, and
+push a matching `v` tag (for example, `v0.1.0`). The publish workflow repeats
+the checks, publishes to npm with provenance, and creates a GitHub release.
+
+Publishing uses npm trusted publishing from `.github/workflows/publish.yml`
+in this repository, with the GitHub environment `npm`. No npm token is stored
+in GitHub. The package must exist on npm and have this trusted publisher
+configured before the workflow can publish.

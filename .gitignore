@@ -4,8 +4,10 @@
 # Repository metadata and documentation
 !/.gitignore
 !/LICENSE
+!/LICENSE-APACHE
 !/README.md
 !/.github/workflows/ci.yml
+!/.github/workflows/publish.yml
 
 # Package metadata
 !/package.json
