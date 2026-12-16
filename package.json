@@ -1,6 +1,6 @@
 {
   "name": "@gentrail/datastar-telemetry",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "OpenTelemetry events and spans for Datastar with Beacon API delivery",
   "license": "(MIT OR Apache-2.0)",
